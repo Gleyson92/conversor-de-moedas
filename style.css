@@ -91,3 +91,34 @@ section{
     font-weight: 700;
     font-size: 20px;
 }
+
+:root {
+  --fundo: #ffffff;
+  --texto: #000000;
+  --card: #f0f0f0;
+}
+
+body.dark {
+  --fundo: #121212;
+  --texto: #ffffff;
+  --card: #1e1e1e;
+}
+
+body {
+  background: var(--fundo);
+  color: var(--texto);
+  transition: 0.3s;
+}
+#toggle-tema {
+  position: fixed !important;
+  top: 15px !important;
+  right: 15px !important;
+  width: 45px !important;
+  height: 45px !important;
+  padding: 0 !important;
+  font-size: 22px;
+  background: none !important;
+  border: none !important;
+  cursor: pointer;
+  z-index: 1000;
+}
